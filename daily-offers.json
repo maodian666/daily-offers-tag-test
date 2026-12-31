@@ -1,11 +1,11 @@
 {
-  "version": 77,
-  "updated_at": "2026-12-31T09:14:05.054Z",
+  "version": 78,
+  "updated_at": "2026-12-31T09:14:11.130Z",
   "site": {
     "id": "site-daily-offers",
     "site_key": "daily-offers",
     "name": "每日优惠信息合集",
-    "title": "每日优惠信息合集（Tag 测试 编辑 #3）",
+    "title": "每日优惠信息合集（Tag 测试 编辑 #4）",
     "enabled": 1
   },
   "categories": [
